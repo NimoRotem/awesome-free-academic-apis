@@ -22,6 +22,7 @@
 | [EPO Open Patent Services](https://www.epo.org/en/searching-for-patents/data/web-services/ops) | 130M+ | Free key | [Docs](https://developers.epo.org/) |
 | [USPTO PatentsView](https://patentsview.org/apis/purpose) | 12M+ | No | [Docs](https://patentsview.org/apis) |
 | [Google Patents (Public Datasets)](https://console.cloud.google.com/marketplace/product/google_patents_public_datasets/google-patents-public-data) | 100M+ | BigQuery free tier | [Docs](https://cloud.google.com/blog/topics/public-datasets/google-patents-public-datasets-connecting-public-paid-and-open-patent-data) |
+| [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) | 7.2M+ (US/EP mechanical) | No | [Docs](https://iptorch.com/free-patent-search-connector) |
 
 ## Datasets & Data
 
